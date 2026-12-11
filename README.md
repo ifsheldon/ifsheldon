@@ -2,7 +2,7 @@
 
 I'm currently working on research of Human Computer Interaction and Human Agent Collaboration for Quantum Computing and Scientific Discovery at NTU. 
 
-I post blogs about Rust, AI and AR on [reify.ing](https://reify.ing).
+I post blogs about Rust, AI, AR and Quantum Computing on [reify.ing](https://reify.ing).
 
 Previously, I learned Computer Graphics, Visualization and Differentiable Rendering at KAUST.
 
